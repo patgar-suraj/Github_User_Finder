@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-gray-100 dark:bg-gray-900">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub User Finder</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-xl space-y-8">
+        <!-- Header -->
+        <div class="text-center">
+            <h1 class="text-3xl font-bold text-gray-900 dark:text-white">
+                GitHub User Finder
+            </h1>
+            <p class="text-gray-600 dark:text-gray-400 mt-2">
+                Enter a GitHub username to fetch profile details
+            </p>
+        </div>
+        <!-- Search Form -->
+        <div class=" flex gap-4">
+            <input id="userInp" type="text" placeholder="Enter GitHub username..."
+                class="flex-1 px-4 py-3 rounded-xl bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 border border-gray-300 dark:border-gray-700 shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition" />
+            <button id="btn"
+                class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl shadow-md transition">
+                Search
+            </button>
+        </div>
+        <div class=" flex-col md:flex-row items-center md:items-start gap-6 bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700"
+            id="profile-card">
+<a href=""></a>
+            
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
